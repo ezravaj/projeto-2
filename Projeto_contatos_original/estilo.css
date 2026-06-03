@@ -1,0 +1,108 @@
+body
+{
+    background-color:aqua;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: auto;
+}
+
+
+header {
+    color: rgb(57, 57, 57);
+position: relative;
+
+text-align: center;
+top: 50px;
+}
+
+.container {
+    background-color: aliceblue;
+    overflow:auto;
+    height: 300px;
+
+
+   margin-left: 500px;
+   margin-right: 500px;
+   margin-top: 150px;
+   
+   
+  
+   
+   display: flex;
+   flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 225px;
+    padding-bottom: 50px;
+    padding-right: 1px;
+    overflow-x: hidden;
+    align-content: center;
+    position: relative;
+    bottom: 80px;
+    
+   
+   
+}
+.container div {
+    border-bottom: 2px solid gray;
+    padding-left:150px;
+    padding-right: 400px;
+    padding-top: 0;
+    padding-bottom: 0;
+    font-size: 11px;
+    position: relative;
+    right: 40px;
+   
+    
+    
+
+}
+.container .div6 {
+    margin-bottom: 0px;
+    
+}
+ .div2 {
+   
+    background-image: url(/imagens/2.jpg);
+    background-repeat: no-repeat;
+    background-position: left;
+}
+ .div1 {
+    
+     background-image: url(/imagens/1.jpg);
+    background-repeat: no-repeat;
+    background-position: left;
+  
+ 
+}
+
+.div3{background-image: url(/imagens/3.jpg);
+    background-repeat: no-repeat;
+    background-position: left;}
+.div4{background-image: url(/imagens/4.jpg);
+    background-repeat: no-repeat;
+    background-position: left;}
+.div5{background-image: url(/imagens/5.jpg);
+    background-repeat: no-repeat;
+    background-position: left;}
+.div6{background-image: url(/imagens/6.jpg);
+    background-repeat: no-repeat;
+    background-position: left;
+    
+   
+}
+
+img {
+    position: relative;
+    left: 320px;
+    bottom: 60px;
+}
+
+a {
+ text-decoration: none;
+ color: black;
+ width: fit-content;
+
+}
+a:hover {background-color: rgb(195, 190, 190);
+position: relative;
+right: 30px;}
